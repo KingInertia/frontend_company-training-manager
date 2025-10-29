@@ -1,0 +1,342 @@
+{
+  "navigation": {
+    "companies": "COMPANIES",
+    "users": "USERS",
+    "about": "ABOUT"
+  },
+  "users": {
+    "names": "Name",
+    "posts": "Post",
+    "phones": "Phone"
+  },
+  "aboutPage": {
+    "aboutUs": "About us",
+    "aboutText": "Text Text Text Text Text Text Text Text Text Text Text Text Text Text Text Text Text Text Text Text Text Text Text Text Text Text",
+    "contacts": "Contacts"
+  },
+  "startPage": {
+    "title": "Front meduzzen intership",
+    "button": "Click",
+    "buttonChangeStrValue": "Change Value"
+  },
+  "Login": {
+    "signIn": "Sign in",
+    "password": "Password",
+    "rememberMe": "Remember me",
+    "loading": "Loading...",
+    "dontHaveAccount": "Don't have an account?",
+    "invalidCredentials": "Incorrect username or password",
+    "networkError": "Network error",
+    "unknownError": "An unknown error occurred",
+    "LoginRequired": "Login is required",
+    "PasswordRequired": "Password is required"
+  },
+  "Registration": {
+    "title": "Registration",
+    "login": "Username",
+    "email": "Email Address",
+    "password": "Password",
+    "confirmPassword": "Confirm Password",
+    "signUp": "Sign Up",
+    "alreadyHaveAccount": "Already have an account? Log in",
+    "success": "Registration successful!",
+    "toLoginPage": "to Login page",
+    "fillInAllFields": "Please fill in all fields.",
+    "invalidEmail": "Invalid email format.",
+    "invalidPassword": "Password must be at least 8 characters long and include upper and lower case letters, numbers, and special characters.",
+    "passwordsDoNotMatch": "Passwords do not match.",
+    "tryLater": "Try later: ",
+    "loading": "Loading..."
+  },
+  "UserMenu": {
+    "settings": "Open settings",
+    "logout": "Logout",
+    "login": "Login"
+  },
+  "UserProfile": {
+    "Loading": "Loading...",
+    "Login": "Login",
+    "Active": "Active",
+    "Yes": "Yes",
+    "No": "No",
+    "ABOUT": "ABOUT",
+    "FirstName": "First Name",
+    "LastName": "Last Name",
+    "Email": "Email",
+    "DateJoined": "Date Joined",
+    "LastLogin": "Last Login",
+    "Never": "Never",
+    "NotProvided": "Not Provided",
+    "DeleteAccount": "Delete Account",
+    "EditProfile": "Edit Profile",
+    "CancelEdit": "Cancel Edit",
+    "SaveEdit": "Save Edit",
+    "AvatarUploaded": "Avatar uploaded",
+    "UploadAvatar": "Upload Avatar",
+    "AddCompany": "Create new Company",
+    "InviteToCompany": "Invite to company"
+  },
+  "DeleteAccountDialog": {
+    "DeleteProfile": "Delete Profile",
+    "EnterPassword": "Enter password for verification",
+    "PasswordRequired": "Please enter password for verification",
+    "Password": "Password",
+    "Loading": "Loading...",
+    "Cancel": "Cancel",
+    "Delete": "Delete",
+    "accountDeleted": "Account deleted"
+  },
+  "DeleteCompanyDialog": {
+    "DeleteCompany": "Delete Company",
+    "ConfirmationMessage": "Enter the name of the company '{{companyName}}' to confirm deletion.",
+    "CompanyName": "Company Name",
+    "InvalidCompanyName": "The company name is incorrect.",
+    "SuccessMessage": "The company has been successfully deleted.",
+    "Loading": "Deleting...",
+    "Cancel": "Cancel",
+    "Delete": "Delete"
+  },
+  "EditCompanyDialog": {
+    "EditCompany": "Edit Company",
+    "EditCompanyInfo": "Update the company details below.",
+    "Name": "Company Name",
+    "Description": "Description",
+    "Visible": "Visible",
+    "Hidden": "Hidden",
+    "Cancel": "Cancel",
+    "Save": "Save",
+    "Loading": "Saving changes...",
+    "FieldRequired": "Name field are required.",
+    "CompanyUpdated": "Company information updated successfully.",
+    "MyCompanies": "Companies"
+  },
+  "CompanyProfile": {
+    "loading": "Loading...",
+    "companyName": "Company name",
+    "owner": "Owner",
+    "aboutCompany": "About company",
+    "description": "Description",
+    "noDescription": "No description available",
+    "dateCreated": "Date created",
+    "dateUpdated": "Date updated",
+    "companyVisibility": "Company visibility",
+    "deleteCompany": "Delete company",
+    "editCompany": "Edit company",
+    "leaveCompany": "Leave this company",
+    "leaveCompanyLoading": "Leaving the company...",
+    "Cancel": "Cancel",
+    "KickMember": "Kick member",
+    "LeaveCompanyQuestion": "Leave the company?",
+    "ConfirmLeaveCompany": "Are you sure you want to leave the company? This action cannot be undone.",
+    "No": "No",
+    "Yes": "Yes",
+    "RequestSending": "Request sending...",
+    "SendJoinRequest": "Send a request to join company",
+    "requestSent": "Request sent",
+    "AppointAdmin": "Appoint Admin",
+    "RemoveAdmin": "Remove admin",
+    "AdminsList": "Admins List",
+    "MembersList": "Members List",
+    "CreateNewQuiz": "Create new quiz",
+    "CancelEditing": "Cancel editing",
+    "EditQuiz": "Edit quiz",
+    "CancelRemove": "Cancel remove",
+    "RemoveQuiz": "Remove quiz",
+    "OpenAnalytics": "Analytics",
+    "ExportResults": "Export results"
+  },
+  "AddCompanyDialog": {
+    "AddCompany": "Add Company",
+    "AddCompanyInfo": "Fill out the information below to add a new company.",
+    "FieldRequired": "This field is required.",
+    "Name": "Name",
+    "Description": "Description",
+    "Visible": "Visible",
+    "Hidden": "Hidden",
+    "Cancel": "Cancel",
+    "Create": "Create",
+    "Loading": "Creating...",
+    "SuccessMessage": "Company Created successfully."
+  },
+  "KickMemberDialog": {
+    "UserKicked": "User successfully kicked",
+    "KickUserQuestion": "Kick current user?",
+    "Loading": "Loading...",
+    "Cancel": "Cancel",
+    "Kick": "Kick him",
+    "KickCurrentUser": "Kick current user"
+  },
+  "InvitationCompanyDialog": {
+    "SelectCompanyToInvite": "Select company to invite",
+    "YourCompanies": "Your companies",
+    "Loading": "Loading...",
+    "InviteSending": "Invite sending...",
+    "Cancel": "Cancel"
+  },
+  "ProfileInvitationsList": {
+    "Sender": "Sender",
+    "Receiver": "Receiver",
+    "Company": "Company",
+    "SendDate": "Send date",
+    "Status": "Status",
+    "InvitationProcessedSuccessfully": "Invitation processed successfully",
+    "Sent": "Sent",
+    "Received": "Received",
+    "WhatToDoWithInvitation": "What to do with this invitation?",
+    "SentBy": "Sent by {{companyName}}",
+    "SentToUser": "Sent to user {{receiverName}}",
+    "ApplyingTheChanges": "Applying the changes...",
+    "Accept": "Accept",
+    "Decline": "Decline",
+    "RevokeInvitation": "Revoke invitation",
+    "DecideLater": "Decide later"
+  },
+  "ProfileLists": {
+    "Invitations": "Invitations",
+    "Requests": "Requests",
+    "companies": "Companies",
+    "QuizzesResults": "Quizzes Results"
+  },
+  "CompanyMembersList": {
+    "SelectUserToKick": "Select user to kick",
+    "Members": "Members",
+    "SelectAdminToAppoint": "Select admin to appoint",
+    "SelectAdminToRemove": "Select admin to remove",
+    "Admins": "Admins",
+    "UserName": "User Name",
+    "Company": "Company",
+    "User": "User",
+    "Role": "Role",
+    "LastQuiz": "Last Quiz",
+    "SelectUserToExport": "Select user to export",
+    "ExportAllUsersResults": "Export all users' results"
+  },
+  "ProfileRequestsList": {
+    "Sender": "Sender",
+    "Receiver": "Receiver",
+    "Company": "Company",
+    "SendDate": "Send date",
+    "Status": "Status",
+    "RequestProcessedSuccessfully": "Request processed successfully",
+    "Received": "Received",
+    "WhatToDoWithThisRequest": "What to do with this request?",
+    "SentBy": "Sent by {{companyName}}",
+    "SentToUser": "Sent to user {{receiverName}}",
+    "ApplyingTheChanges": "Applying the changes...",
+    "Reject": "Reject",
+    "Cancel": "Cancel",
+    "DecideLater": "Decide later",
+    "Sent": "Sent",
+    "Approve": "Approve"
+  },
+  "AppointAdminDialog": {
+    "UserAppointAdmin": "User appoint admin",
+    "AppointCurrentUserAdmin": "Appoint current user admin",
+    "AppointingNewAdmin": "Appointing new admin...",
+    "AppointAdmin": "Appoint admin"
+  },
+  "RemoveAdminDialog": {
+    "AdminRoleRemoved": "Admin role removed",
+    "RemoveUserAdminRole": "Remove user admin role",
+    "RemovingAdminRole": "Removing admin role...",
+    "RemoveAdmin": "Remove admin"
+  },
+  "CreateQuizModal": {
+    "AnswerCannotBeEmpty": "Answer cannot be empty",
+    "ValidQuestionRequirement": "Please provide a valid question with at least two answer choices and one correct answer",
+    "RequiredFieldsAndQuestions": "Please fill all required fields and add at least two questions",
+    "QuizSuccessfullyAdded": "Quiz successfully added",
+    "AddNewQuiz": "Add new quiz",
+    "AddingNewQuiz": "Adding new quiz...",
+    "Title": "Title",
+    "Description": "Description",
+    "FrequencyDays": "Frequency (Days)",
+    "Question": "Question",
+    "Answers": "Answers",
+    "AddAnswer": "Add Answer",
+    "Add": "Add",
+    "SaveChanges": "Save Changes",
+    "AddQuestion": "Add Question",
+    "AnswersLabel": "Answers:",
+    "ExistingQuestions": "Existing Questions"
+  },
+  "EditQuizModal": {
+    "Title": "Title",
+    "Description": "Description",
+    "FrequencyDays": "Frequency (Days)",
+    "Question": "Question",
+    "AddAnswer": "Add Answer",
+    "SaveChanges": "Save Changes",
+    "AddQuestion": "Add Question",
+    "Answers": "Answers",
+    "ExistingQuestions": "Existing Questions",
+    "SubmitQuiz": "Submit Quiz"
+  },
+  "QuizzesList": {
+    "SelectQuizToRemove": "Select Quiz to remove",
+    "SelectQuizToEdit": "Select Quiz to edit",
+    "Quizzes": "Quizzes"
+  },
+  "RemoveQuizDialog": {
+    "QuizRemoved": "Quiz removed",
+    "RemoveCurrentQuiz": "Remove current quiz?",
+    "RemovingQuiz": "Removing quiz...",
+    "Cancel": "Cancel",
+    "RemoveQuiz": "Remove quiz"
+  },
+  "QuizPage": {
+    "QuizWasAdded": "Survey added",
+    "FrequencyDays": "Frequency (days)",
+    "AboutQuiz": "About the survey",
+    "QuizResults": "Survey results",
+    "Time": "Time",
+    "Score": "Score",
+    "StartQuiz": "Start survey",
+    "TryAgain": "Try again",
+    "ReturnToCompanyPage": "Return to company page",
+    "TestStartedAt": "Test started at"
+  },
+  "Questions": {
+    "CompleteQuiz": "Complete quiz"
+  },
+  "AnalyticsModal": {
+    "EndDate": "End Date",
+    "StartDate": "Start Date",
+    "Apply": "Apply",
+    "BackToUserStatistics": "Back to User Statistics",
+    "ShowAllQuizzesStatistics": "Show Statistics for All Quizzes",
+    "NavigateToPage": "Navigate to Page",
+    "User": "User",
+    "Quiz": "Quiz"
+  },
+  "ProfileQuizzesList": {
+    "Quiz": "Quiz",
+    "Date": "Date",
+    "QuizTitle": "Quiz Title",
+    "CorrectAnswer": "Correct Answer",
+    "TotalQuestions": "Total Questions"
+  },
+  "ProfileAnalyticsModal": {
+    "QuizResults": "All quizzes avarage score"
+  },
+  "MembersExportDialog": {
+    "ExportResults": "Export results",
+    "ExportCurrentUserResults": "Do you want to export current user results",
+    "ExportAllUsersResults": "Do you want to export all users' results",
+    "ExportInCsvFormat": "Export in csv format",
+    "ExportInJsonFormat": "Export in json format",
+    "Cancel": "Cancel"
+  },
+  "UserExportDialog": {
+    "ExportQuizResult": "Export quiz result",
+    "ExportCurrentQuizResult": "Do you want export current quiz result",
+    "ExportInCsvFormat": "Export in csv format",
+    "ExportInJsonFormat": "Export in json format"
+  },
+  "NotificationWindow": {
+    "NewNotification": "New notification"
+  },
+  "Notifications": {
+    "NoNewNotifications": "No new notifications"
+  }
+}

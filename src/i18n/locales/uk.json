@@ -1,0 +1,347 @@
+{
+  "navigation": {
+    "companies": "КОМПАНІЇ",
+    "users": "КОРИСТУВАЧІ",
+    "about": "ПРО НАС"
+  },
+  "users": {
+    "names": "Ім'я",
+    "posts": "Пошта",
+    "phones": "Телефон"
+  },
+  "companies": {
+    "titles": "Назва",
+    "posts": "Пошта",
+    "phones": "Телефон"
+  },
+  "aboutPage": {
+    "aboutUs": "Про нас",
+    "aboutText": "Текст Текст Текст Текст Текст Текст Текст Текст Текст Текст Текст Текст Текст Текст Текст Текст Текст Текст Текст Текст Текст Текст Текст Текст Текст Текст",
+    "contacts": "Наші контакти"
+  },
+  "startPage": {
+    "title": "Front meduzzen стажування",
+    "button": "Натисни",
+    "buttonChangeStrValue": "Змінити значення"
+  },
+  "Login": {
+    "signIn": "Увійти",
+    "password": "Пароль",
+    "rememberMe": "Запам'ятати мене",
+    "loading": "Завантаження...",
+    "dontHaveAccount": "Немає акаунту?",
+    "invalidCredentials": "Неправильний логін чи пароль",
+    "networkError": "Помилка зв'язку",
+    "unknownError": "Сталася невідома помилка",
+    "LoginRequired": "Логін є обов'язковим",
+    "PasswordRequired": "Пароль є обов'язковим"
+  },
+  "Registration": {
+    "title": "Реєстрація",
+    "login": "Логін",
+    "email": "Електронна пошта",
+    "password": "Пароль",
+    "confirmPassword": "Підтвердьте пароль",
+    "signUp": "Зареєструватися",
+    "alreadyHaveAccount": "Вже є акаунт? Увійти",
+    "success": "Реєстрація успішна!",
+    "toLoginPage": "на сторінку входу",
+    "fillInAllFields": "Будь ласка, заповніть усі поля.",
+    "invalidEmail": "Невірний формат електронної пошти.",
+    "invalidPassword": "Пароль повинен містити щонайменше 8 символів, включаючи літери верхнього та нижнього регістру, цифри та спеціальні символи.",
+    "passwordsDoNotMatch": "Паролі не збігаються.",
+    "tryLater": "Спробуйте пізніше: ",
+    "loading": "Завантаження..."
+  },
+  "UserMenu": {
+    "settings": "Відкрити налаштування",
+    "logout": "Вийти",
+    "login": "Увійти"
+  },
+  "UserProfile": {
+    "Loading": "Завантаження...",
+    "Login": "Логін",
+    "Active": "Активний",
+    "Yes": "Так",
+    "No": "Ні",
+    "ABOUT": "ПРО КОРИСТУВАЧА",
+    "FirstName": "Ім'я",
+    "LastName": "Прізвище",
+    "Email": "Електронна пошта",
+    "DateJoined": "Дата приєднання",
+    "LastLogin": "Останній вхід",
+    "Never": "Ніколи",
+    "NotProvided": "Не вказано",
+    "DeleteAccount": "Видалити акаунт",
+    "EditProfile": "Редагувати профіль",
+    "CancelEdit": "Скасувати редагування",
+    "SaveEdit": "Зберегти зміни",
+    "AvatarUploaded": "Аватар завантажено",
+    "UploadAvatar": "Завантажити аватар",
+    "MyCompanies": "Компанії",
+    "AddCompany": "Створити нову компанію",
+    "InviteToCompany": "Запросити до компанії"
+  },
+  "DeleteAccountDialog": {
+    "DeleteProfile": "Видалити профіль",
+    "EnterPassword": "Введіть пароль для підтверждения особистості",
+    "PasswordRequired": "Введіть пароль для підтверждения особистості",
+    "Password": "Пароль",
+    "Loading": "Завантаження...",
+    "Cancel": "Отмена",
+    "Delete": "Удалить",
+    "accountDeleted": "Акаунт видалено"
+  },
+  "DeleteCompanyDialog": {
+    "DeleteCompany": "Видалити компанію",
+    "ConfirmationMessage": "Введіть назву компанії '{{companyName}}', щоб підтвердити видалення.",
+    "CompanyName": "Назва компанії",
+    "InvalidCompanyName": "Назва компанії введена неправильно.",
+    "SuccessMessage": "Компанію успішно видалено.",
+    "Loading": "Видалення...",
+    "Cancel": "Скасувати",
+    "Delete": "Видалити"
+  },
+  "EditCompanyDialog": {
+    "EditCompany": "Редагування компанії",
+    "EditCompanyInfo": "Оновіть дані про компанію нижче.",
+    "Name": "Назва компанії",
+    "Description": "Опис",
+    "Visible": "Видима",
+    "Hidden": "Прихована",
+    "Cancel": "Скасувати",
+    "Save": "Зберегти",
+    "Loading": "Збереження змін...",
+    "FieldRequired": "Поле ім`я має бути заповнено.",
+    "CompanyUpdated": "Дані компанії успішно оновлено."
+  },
+  "CompanyProfile": {
+    "loading": "Завантаження...",
+    "companyName": "Назва компанії",
+    "owner": "Власник",
+    "aboutCompany": "Про компанію",
+    "description": "Опис",
+    "noDescription": "Немає опису",
+    "dateCreated": "Дата створення",
+    "dateUpdated": "Дата оновлення",
+    "companyVisibility": "Видимість компанії",
+    "deleteCompany": "Видалити компанію",
+    "editCompany": "Редагувати компанію",
+    "leaveCompany": "Покинути цю компанію",
+    "leaveCompanyLoading": "Покидаєм компанію...",
+    "Cancel": "Скасувати",
+    "KickMember": "Виключити учасника",
+    "LeaveCompanyQuestion": "Покинути компанію?",
+    "ConfirmLeaveCompany": "Ви точно хочете покинути компанію? Цю дію не можна буде скасувати.",
+    "No": "Ні",
+    "Yes": "Так",
+    "RequestSending": "Надсилання запиту...",
+    "SendJoinRequest": "Надіслати запит на приєднання",
+    "requestSent": "Запит на вступ відправлено",
+    "AppointAdmin": "Призначити адміністратора",
+    "RemoveAdmin": "Забрати роль адміністратора",
+    "AdminsList": "Список адміністраторів",
+    "MembersList": "Список учасників",
+    "CreateNewQuiz": "Створити нове опитування",
+    "CancelEditing": "Скасувати редагування",
+    "EditQuiz": "Редагувати опитування",
+    "CancelRemove": "Скасувати видалення",
+    "RemoveQuiz": "Видалити опитування",
+    "OpenAnalytics": "Аналітика",
+    "ExportResults": "Експортувати результати"
+  },
+  "AddCompanyDialog": {
+    "AddCompany": "Додати компанію",
+    "AddCompanyInfo": "Заповніть інформацію нижче, щоб додати нову компанію.",
+    "FieldRequired": "Це поле обов'язкове.",
+    "Name": "Назва",
+    "Description": "Опис",
+    "Visible": "Видимий",
+    "Hidden": "Прихований",
+    "Cancel": "Скасувати",
+    "Create": "Створити",
+    "Loading": "Створення...",
+    "SuccessMessage": "Компанія створена!"
+  },
+  "KickMemberDialog": {
+    "UserKicked": "Користувача успішно виключено",
+    "KickUserQuestion": "Виключити поточного користувача?",
+    "Loading": "Завантаження...",
+    "Cancel": "Скасувати",
+    "Kick": "Виключити його",
+    "KickCurrentUser": "Вигнати цього користувача?"
+  },
+  "InvitationCompanyDialog": {
+    "SelectCompanyToInvite": "Виберіть компанію для запрошення",
+    "YourCompanies": "Ваші компанії",
+    "Loading": "Завантаження...",
+    "InviteSending": "Запрошення відправляється...",
+    "Cancel": "Скасувати"
+  },
+  "ProfileInvitationsList": {
+    "Sender": "Відправник",
+    "Receiver": "Отримувач",
+    "Company": "Компанія",
+    "SendDate": "Дата",
+    "Status": "Статус",
+    "InvitationProcessedSuccessfully": "Запрошення успішно оброблено",
+    "Sent": "Відправлено",
+    "Received": "Отримано",
+    "WhatToDoWithInvitation": "Що робити з цим запрошенням?",
+    "SentBy": "Відправлено компанією {{companyName}}",
+    "SentToUser": "Відправлено користувачу {{receiverName}}",
+    "ApplyingTheChanges": "Застосовуються зміни...",
+    "Accept": "Прийняти",
+    "Decline": "Відхилити",
+    "RevokeInvitation": "Відкликати запрошення",
+    "DecideLater": "Вирішити пізніше"
+  },
+  "ProfileLists": {
+    "Invitations": "Запрошення",
+    "Requests": "Запити",
+    "companies": "Компанії",
+    "QuizzesResults": "Результати опитувань"
+  },
+  "CompanyMembersList": {
+    "SelectUserToKick": "Виберіть користувача для вигнання",
+    "Members": "Учасники",
+    "SelectAdminToAppoint": "Виберіть адміністратора для призначення",
+    "SelectAdminToRemove": "Виберіть адміністратора щоб забрати роль",
+    "Admins": "Адміністратори",
+    "UserName": "Ім'я користувача",
+    "Company": "Компанія",
+    "User": "Користувач",
+    "Role": "Роль",
+    "LastQuiz": "Останнє опитування",
+    "SelectUserToExport": "Виберіть користувача для експорту",
+    "ExportAllUsersResults": "Експортувати результати всіх користувачів"
+  },
+  "ProfileRequestsList": {
+    "Sender": "Відправник",
+    "Receiver": "Отримувач",
+    "Company": "Компанія",
+    "SendDate": "Дата відправлення",
+    "Status": "Статус",
+    "RequestProcessedSuccessfully": "Запит успішно оброблено",
+    "Received": "Отримано",
+    "WhatToDoWithThisRequest": "Що робити з цим запитом?",
+    "SentBy": "Відправлено компанією {{companyName}}",
+    "SentToUser": "Відправлено користувачу {{receiverName}}",
+    "ApplyingTheChanges": "Застосовуються зміни...",
+    "Reject": "Відхилити",
+    "Cancel": "Скасувати",
+    "DecideLater": "Вирішити пізніше",
+    "Sent": "Відправлено",
+    "Approve": "Схвалити"
+  },
+  "AppointAdminDialog": {
+    "UserAppointAdmin": "Користувач призначений адміністратором",
+    "AppointCurrentUserAdmin": "Призначити поточного користувача адміністратором",
+    "AppointingNewAdmin": "Призначення нового адміністратора...",
+    "AppointAdmin": "Призначити адміністратора"
+  },
+  "RemoveAdminDialog": {
+    "AdminRoleRemoved": "Роль адміністратора забрана",
+    "RemoveUserAdminRole": "Забрати роль адміністратора користувача",
+    "RemovingAdminRole": "Видалення ролі адміністратора...",
+    "RemoveAdmin": "Забрати роль адміністратора"
+  },
+  "CreateQuizModal": {
+    "AnswerCannotBeEmpty": "Відповідь не може бути порожньою",
+    "ValidQuestionRequirement": "Будь ласка, надайте дійсне питання з принаймні двома варіантами відповідей і одним правильним варіантом",
+    "RequiredFieldsAndQuestions": "Заповніть усі обов'язкові поля та додайте хоча б два питання",
+    "QuizSuccessfullyAdded": "Опитування успішно додано",
+    "AddNewQuiz": "Додати нове опитування",
+    "AddingNewQuiz": "Додавання нового опитування...",
+    "Title": "Назва",
+    "Description": "Опис",
+    "FrequencyDays": "Частота (дні)",
+    "Question": "Питання",
+    "Answers": "Відповіді",
+    "AddAnswer": "Додати відповідь",
+    "Add": "Додати",
+    "SaveChanges": "Зберегти зміни",
+    "AddQuestion": "Додати питання",
+    "AnswersLabel": "Відповіді:",
+    "ExistingQuestions": "Існуючі питання"
+  },
+  "EditQuizModal": {
+    "Title": "Назва",
+    "Description": "Опис",
+    "FrequencyDays": "Частота (дні)",
+    "Question": "Питання",
+    "AddAnswer": "Додати відповідь",
+    "SaveChanges": "Зберегти зміни",
+    "AddQuestion": "Додати питання",
+    "Answers": "Відповіді",
+    "ExistingQuestions": "Існуючі питання",
+    "SubmitQuiz": "Зберегти опитування"
+  },
+  "QuizzesList": {
+    "SelectQuizToRemove": "Виберіть опитування для видалення",
+    "SelectQuizToEdit": "Виберіть опитування для редагування",
+    "Quizzes": "Опитування"
+  },
+  "RemoveQuizDialog": {
+    "QuizRemoved": "Опитування видалено",
+    "RemoveCurrentQuiz": "Видалити данне опитування?",
+    "RemovingQuiz": "Видалення опитування...",
+    "Cancel": "Скасувати",
+    "RemoveQuiz": "Видалити опитування"
+  },
+  "QuizPage": {
+    "QuizWasAdded": "Опитування додано",
+    "FrequencyDays": "Кількість днів на виконання",
+    "AboutQuiz": "Про опитування",
+    "QuizResults": "Результати опитування: ",
+    "Time": "Час",
+    "Score": "Результат",
+    "StartQuiz": "Розпочати опитування",
+    "TryAgain": "Спробувати ще раз",
+    "ReturnToCompanyPage": "Повернутися на сторінку компанії",
+    "TestStartedAt": "Тест почався о"
+  },
+  "Questions": {
+    "CompleteQuiz": "Завершити опитування"
+  },
+  "AnalyticsModal": {
+    "EndDate": "Кінцева дата",
+    "StartDate": "Початкова дата",
+    "Apply": "Застосувати",
+    "BackToUserStatistics": "Назад до статистики користувачів",
+    "ShowAllQuizzesStatistics": "Показати статистику за всіма опитуваннями",
+    "NavigateToPage": "Перейти до сторінки",
+    "User": "Користувач",
+    "Quiz": "Опитування"
+  },
+  "ProfileQuizzesList": {
+    "Quiz": "Опитування",
+    "Date": "Дата",
+    "QuizTitle": "Назва опитування",
+    "CorrectAnswer": "Правильна відповідь",
+    "TotalQuestions": "Загальна кількість запитань"
+  },
+  "ProfileAnalyticsModal": {
+    "QuizResults": "Середній бал по всім опитуванням"
+  },
+  "MembersExportDialog": {
+    "ExportResults": "Експортувати результати",
+    "ExportCurrentUserResults": "Чи хочете ви експортувати результати поточного користувача?",
+    "ExportAllUsersResults": "Чи хочете ви експортувати результати всіх користувачів?",
+    "ExportInCsvFormat": "Експортувати у форматі csv",
+    "ExportInJsonFormat": "Експортувати у форматі json",
+    "Cancel": "Скасувати"
+  },
+  "UserExportDialog": {
+    "ExportQuizResult": "Експортувати результат опитування",
+    "ExportCurrentQuizResult": "Ви хочете експортувати результат поточного опитування?",
+    "ExportInCsvFormat": "Експортувати у форматі CSV",
+    "ExportInJsonFormat": "Експортувати у форматі JSON"
+  },
+  "NotificationWindow": {
+    "NewNotification": "Нове сповіщення"
+  },
+  "Notifications": {
+    "NoNewNotifications": "Немає нових сповіщень"
+  }
+}
